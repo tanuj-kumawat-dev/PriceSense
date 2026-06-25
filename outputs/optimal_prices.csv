@@ -1,0 +1,18 @@
+category,pack_size,optimal_price_bin,bin_qty,bin_revenue,bin_tx_count
+Protein Shake,12-Pack,140.0,293,41134.72,145
+Protein Bar,12-Pack,145.0,275,40245.34,136
+Meal Replacement,12-Pack,125.0,317,39954.15,166
+Supplement,12-Pack,125.0,265,32817.79,133
+Electrolyte Drink,12-Pack,80.0,179,14357.26,91
+Supplement,4-Pack,44.0,608,26686.41,312
+Protein Shake,4-Pack,32.0,763,24589.01,385
+Electrolyte Drink,4-Pack,32.0,680,22084.370000000003,353
+Meal Replacement,4-Pack,48.0,435,20784.73,208
+Protein Bar,4-Pack,24.0,690,17052.56,321
+Healthy Snack,4-Pack,38.0,291,11045.68,132
+Protein Bar,Single,22.0,1137,24756.1,579
+Meal Replacement,Single,10.0,2103,20817.0,1025
+Healthy Snack,Single,19.0,1095,20447.64,561
+Protein Shake,Single,14.0,1093,15182.35,549
+Electrolyte Drink,Single,18.0,645,11841.0,345
+Supplement,Single,14.0,804,11308.87,421
